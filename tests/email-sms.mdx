@@ -26,7 +26,7 @@ The steps wait for the message to arrive, then parse it with AI: no format confi
 
 ## Addresses and phone numbers
 
-**Email** works out of the box. Any address on the `kappti.dev` domain is a live test mailbox, so you can use a fresh one per run: `signup-test@kappti.dev`, `qa-reset@kappti.dev`, or whatever fits your flow. To guarantee a unique inbox on every execution, build the address from the **Random** tab in the variable picker, for example `{Random text}@kappti.dev`, so a sign-up never collides with a previous run. See [Variables in tests](/tests/variables) for the random presets.
+**Email** works out of the box. Any address on the `kapptivate.email` domain is a live test mailbox, so you can use a fresh one per run: `signup-test@kapptivate.email`, `qa-reset@kapptivate.email`, or whatever fits your flow. To guarantee a unique inbox on every execution, build the address from the **Random** tab in the variable picker, for example `{Random text}@kapptivate.email`, so a sign-up never collides with a previous run. See [Variables in tests](/tests/variables) for the random presets.
 
 **Phone numbers** are attached to your organization. For now, ask your account manager to provision the numbers your SMS tests need, then use them in the **Get sms code** step.
 
