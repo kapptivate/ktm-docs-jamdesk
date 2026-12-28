@@ -635,6 +635,20 @@
             ]
           },
           {
+            "tab": "Observability",
+            "icon": "chart-line",
+            "groups": [
+              {
+                "group": "Get started",
+                "icon": "rocket",
+                "expanded": true,
+                "pages": [
+                  "observability/setup"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "MCP",
             "icon": "robot",
             "groups": [
@@ -1759,6 +1773,20 @@
                     "page": "fr/tests/actions/legacy/ethernet",
                     "tag": "Deprecated"
                   }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Observabilité",
+            "icon": "chart-line",
+            "groups": [
+              {
+                "group": "Pour commencer",
+                "icon": "rocket",
+                "expanded": true,
+                "pages": [
+                  "fr/observability/setup"
                 ]
               }
             ]
