@@ -32,16 +32,6 @@
       "permanent": true
     },
     {
-      "source": "/hardware/headless-login",
-      "destination": "/hardware/overview",
-      "permanent": true
-    },
-    {
-      "source": "/fr/hardware/headless-login",
-      "destination": "/fr/hardware/overview",
-      "permanent": true
-    },
-    {
       "source": "/hardware/macmini-network",
       "destination": "/hardware/overview",
       "permanent": true
@@ -1263,7 +1253,8 @@
                 "hidden": true,
                 "searchable": true,
                 "pages": [
-                  "hardware/swap-battery"
+                  "hardware/swap-battery",
+                  "hardware/headless-login"
                 ]
               }
             ]
@@ -2406,7 +2397,8 @@
                 "hidden": true,
                 "searchable": true,
                 "pages": [
-                  "fr/hardware/swap-battery"
+                  "fr/hardware/swap-battery",
+                  "fr/hardware/headless-login"
                 ]
               }
             ]
